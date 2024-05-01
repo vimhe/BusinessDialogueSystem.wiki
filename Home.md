@@ -33,8 +33,11 @@ The variable EventTrigger is true and needs to be triggered by an event to enter
 Type Writer: typewriter effect
 
 ## Open BP_RoleChatConfig
-![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/8e762fc8-74c5-4e1f-ac7e-0d41d93ef700)
+![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/4e2d773b-fd33-4d73-9790-c8a43327a1ba)
+
 ChatIcon : Speaker image
+ChatSoundEffect: If chatsound is not configured in BP_DialogConfig, you can configure the dialogue sound effect here
+ChatMontage: Speaking Anim
 LeftPos : Speaker image show position
 
 Example of can be found @ Youtube: https://youtu.be/GPz5icxTedU
