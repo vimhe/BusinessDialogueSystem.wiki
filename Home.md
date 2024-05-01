@@ -23,6 +23,7 @@ The variable EventTrigger is true and needs to be triggered by an event to enter
 
 ### DialogContentArray
 ChatID: unique id
+
 ChatName: speaker name
 ChatText:speaker content
 ChatSound: play ChatText sound
