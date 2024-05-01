@@ -40,4 +40,4 @@ Type Writer: typewriter effect
 * ChatMontage: Speaking Anim
 * LeftPos : Speaker image show position
 
-Example of can be found @ Youtube: https://youtu.be/GPz5icxTedU
+Example of can be found @ Youtube: https://youtu.be/ub3o7H-ut7g
