@@ -14,8 +14,10 @@ Open Unreal Editor. Open folder (In Unreal Editor folder tab): All\Engine\Plugin
 ### Open Asset BP_DialogConfig. 
 ![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/2096e91c-9b9e-41e6-bcbd-dcfac810bd3c)
 
-### AutoPlayTime ：Variable AutoPlayTime <= 0 requires clicking to enter the next paragraph,  AutoPlayTime > 0 means the dialogue automatically plays. 
-### EventTrigger ：The variable EventTrigger is true and needs to be triggered by an event to enter the next section.
+### AutoPlayTime ：
+Variable AutoPlayTime <= 0 requires clicking to enter the next paragraph,  AutoPlayTime > 0 means the dialogue automatically plays. 
+### EventTrigger ：
+The variable EventTrigger is true and needs to be triggered by an event to enter the next section.
 ![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/be25b81a-ec27-4ec7-866d-2d5ce77ca198)
 
 ### DialogContentArray
