@@ -22,8 +22,7 @@ The variable EventTrigger is true and needs to be triggered by an event to enter
 ![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/be25b81a-ec27-4ec7-866d-2d5ce77ca198)
 
 ### DialogContentArray
-ChatID: unique id
-
+ChatID: unique id \n
 ChatName: speaker name
 ChatText:speaker content
 ChatSound: play ChatText sound
