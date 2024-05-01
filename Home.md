@@ -12,7 +12,8 @@ Open Unreal Editor. Open folder (In Unreal Editor folder tab): All\Engine\Plugin
 
 ## Create New Dialog
 ### Open Asset BP_DialogConfig. 
-![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/2096e91c-9b9e-41e6-bcbd-dcfac810bd3c)
+![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/e967957e-88a1-460b-9ca3-672fa75d2c31)
+
 
 ### AutoPlayTime ：
 Variable AutoPlayTime <= 0 requires clicking to enter the next paragraph,  AutoPlayTime > 0 means the dialogue automatically plays. 
@@ -24,6 +25,7 @@ The variable EventTrigger is true and needs to be triggered by an event to enter
    ChatID: unique id
    ChatName: speaker name
    ChatText:speaker content
+   ChatSound: play ChatText sound
    OptionMap: Key is opetion content, Value is ChatID
 
 ## Open BP_GameConfig
