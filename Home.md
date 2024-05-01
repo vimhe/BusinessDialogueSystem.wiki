@@ -22,11 +22,11 @@ The variable EventTrigger is true and needs to be triggered by an event to enter
 ![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/be25b81a-ec27-4ec7-866d-2d5ce77ca198)
 
 ### DialogContentArray
-   ChatID: unique id
-   ChatName: speaker name
-   ChatText:speaker content
-   ChatSound: play ChatText sound
-   OptionMap: Key is opetion content, Value is ChatID
+ChatID: unique id
+ChatName: speaker name
+ChatText:speaker content
+ChatSound: play ChatText sound
+OptionMap: Key is opetion content, Value is ChatID
 
 ## Open BP_GameConfig
 ![image](https://github.com/vimhe/BusinessDialogueSystem/assets/118166128/cc8a991c-3dda-4bbf-9643-3c53628770e5)
